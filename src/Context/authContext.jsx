@@ -25,7 +25,7 @@ export const AuthProvider = ({ children }) => {
             withCredentials: true,
           },
         );
-        console.log("User data from /me:", res.data); // ✅ check user
+        // console.log("User data from /me:", res.data); // ✅ check user
         setUser(res.data);
       } catch (err) {
         console.log("No user:", err.response?.data?.message);

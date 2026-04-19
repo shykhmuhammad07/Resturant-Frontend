@@ -16,7 +16,7 @@ const ManageBookings = () => {
 
   const fetchBookings = async () => {
     try {
-      const response = await axios.get("http://localhost:5000/api/admin/bookings", {
+      const response = await axios.get(`${import.meta.env.VITE_BACKEND_URL}/api/admin/bookings`, {
         withCredentials: true,
       });
       setBookings(response.data);

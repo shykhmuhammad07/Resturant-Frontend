@@ -450,7 +450,7 @@ const AdminDashboard = () => {
           </Link>
 
           <Link
-            to="/admin/users"
+            to="/admin/users/edit"
             className="p-4 border rounded-lg hover:border-orange-500 hover:bg-orange-50 transition text-center"
           >
             <Users className="h-6 w-6 text-orange-500 mx-auto mb-2" />

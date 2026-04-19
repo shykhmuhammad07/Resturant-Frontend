@@ -42,8 +42,7 @@ const UserDashboard = () => {
       setStats({
         totalBookings: bookingsRes.data.length,
         upcomingBookings: upcoming,
-        totalReviews: reviewsRes.data.length,
-        favoriteRestaurants: 3, // This would come from a favorites endpoint
+        totalReviews: reviewsRes.data.length, // This would come from a favorites endpoint
       });
 
       setRecentBookings(bookingsRes.data.slice(0, 3));
@@ -76,7 +75,7 @@ const UserDashboard = () => {
       </div>
 
       {/* Stats Grid */}
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+      <div className="grid justify-evenly grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
         <div className="bg-white rounded-lg shadow-md p-6">
           <div className="flex items-center justify-between">
             <div>
@@ -125,20 +124,6 @@ const UserDashboard = () => {
           >
             View all reviews →
           </Link>
-        </div>
-
-        <div className="bg-white rounded-lg shadow-md p-6">
-          <div className="flex items-center justify-between">
-            <div>
-              <p className="text-gray-500 text-sm">Favorites</p>
-              <h3 className="text-3xl font-bold mt-1">
-                {stats.favoriteRestaurants}
-              </h3>
-            </div>
-            <div className="bg-red-100 p-3 rounded-lg">
-              <Heart className="h-6 w-6 text-red-500" />
-            </div>
-          </div>
         </div>
       </div>
 
